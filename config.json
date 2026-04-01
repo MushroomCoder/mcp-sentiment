@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "sentiment-analyzer": {
+      "command": "python",
+      "args": ["server.py"],
+      "cwd": "c:\\Users\\aryan\\OneDrive\\Desktop\\mcp-sentiment"
+    }
+  }
+}
